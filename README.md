@@ -64,6 +64,14 @@ To design and simulate a CMOS inverter circuit using Synopsys EDA tools, analyze
 <img width="1473" height="1142" alt="image" src="https://github.com/user-attachments/assets/860e5c89-25c6-4abd-9797-4ccd8efff2f7" />
 
 
+
+
+
+
+
+
+
+
 ## Results:
 
 1.	Successfully designed the CMOS inverter schematic using Cadence EDA tools.
